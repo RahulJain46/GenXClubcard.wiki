@@ -2,9 +2,9 @@
 
 ## Application 
 
-IF you have large application , we should have poped up all the state in the higher order component and make it stateful component with states.
+IF you have large application , we should have **poped up all the state in the higher order component** and make it stateful component with states.
 
-If you want to call API - 
+If you want to **call API** - 
 
 componentDidMount() {
     fetch("http://localhost:3000/stocks")
@@ -16,7 +16,7 @@ componentDidMount() {
       });
   }
 
-If you want to declare a state - initilise a state
+If you want to **declare a state - initilise a state**
 constructor(props) {
     super(props);
     this.state = {
@@ -26,7 +26,7 @@ constructor(props) {
     };
   }
 
-If you want to render items in child component then -  pass then as a props to child component and in child component accept it as a props - 
+If you want to render **items in child component** then -  pass then as a props to child component and in child component accept it as a props - 
 
 Parent component - 
 <StockContainer
@@ -39,8 +39,8 @@ Child component -
 {this.props.stocks}
 </div>
 
-If you want to handle click or any changes happens when child component changes parent 
-want to change parent from child - 
+If you want to handle click or any changes happens **when child component changes parent **
+**want to change parent from child **- 
 1. declare a function in parent component -
      addPortfolio = stock => {
     this.setState({
