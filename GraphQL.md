@@ -12,3 +12,7 @@ With this unneccesary data will also come . (over fatching)
 But
 With the GraphQL , we get only what we need .
 One query and will get required fields
+
+Resolver 👍 
+Passing data between resolvers
+a **context** is a mutable Object that is provided to all resolvers. It’s created and destroyed between every request. It is a great place to store common Auth data, common models/fetchers for APIs and databases, etc. At PayPal, we’re a big Node.js shop w/ infrastructure built on Express, so we store Express’ req in there.
