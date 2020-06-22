@@ -30,3 +30,6 @@ A higher-order component is a function that takes a component and returns a new 
 `const reversedName = reverse(name)`
 `<reversedName>Hello</reversedName>`
 `//=> <span>olleH</span>`
+
+### Currying
+Currying is the process of breaking down a function into a series of functions that each take a single argument. 
