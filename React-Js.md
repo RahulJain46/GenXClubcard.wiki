@@ -31,5 +31,13 @@ A higher-order component is a function that takes a component and returns a new 
 `<reversedName>Hello</reversedName>`
 `//=> <span>olleH</span>`
 
+This is just one application of HOC, you can use it in any way you want. Basically what it does is
+Take a component as argument
+Return something — this can be anything. Literally anything. You can completely disregard the original component and render something completely new.
+What you want to do is up to your imaginations. In short, HOC helps you organise your codebase in a much better way and to decrease code redundancy.
+Even Redux uses HOC. The connect statement that you have come across is a HOC that does so many things with the original component.
+If you see the same code is written in many places in your codebase there might be a chance to move this to a HOC and make your codebase a lot cleaner.
+
 ### Currying
-Currying is the process of breaking down a function into a series of functions that each take a single argument. 
+Currying is the process of breaking down a function into a series of functions that each take a single argument.
+ 
