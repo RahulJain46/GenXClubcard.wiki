@@ -14,3 +14,6 @@ A function is said to be pure if:
 Its return value is only determined by its input values.
 Its return value is always the same for the same input values.
 A React component can be considered pure if it renders the same output for the same state and props. 
+
+### significance of second parameter in setstate ? 
+we can pass setState an optional second parameter that is a callback function. This function will get invoked immediately after setState finishes setting a new state. 
