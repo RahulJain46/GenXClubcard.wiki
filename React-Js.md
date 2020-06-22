@@ -17,3 +17,16 @@ A React component can be considered pure if it renders the same output for the s
 
 ### significance of second parameter in setstate ? 
 we can pass setState an optional second parameter that is a callback function. This function will get invoked immediately after setState finishes setting a new state. 
+
+### higher-order components (HOC) in React
+A higher-order component is a function that takes a component and returns a new component.
+`const reverse = (PassedComponent) =>`
+  `({ children, ...props }) =>`
+    `<PassedComponent {...props}>`
+      `{children.split("").reverse().join("")}`
+    `</PassedComponent>`
+
+`const name = (props) => <span>{props.children}</span>`
+`const reversedName = reverse(name)`
+`<reversedName>Hello</reversedName>`
+`//=> <span>olleH</span>`
