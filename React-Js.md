@@ -8,3 +8,9 @@ There is no guarantee of synchronous operation of calls to setState and calls ma
 
 If mutable objects are being used and the logic cannot be implemented in shouldComponentUpdate(), calling setState() only when the new state differs from the previous state will avoid unnecessary re-renders.
 
+### pure function ? 
+
+A function is said to be pure if:
+Its return value is only determined by its input values.
+Its return value is always the same for the same input values.
+A React component can be considered pure if it renders the same output for the same state and props. 
