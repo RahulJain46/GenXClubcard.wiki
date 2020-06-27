@@ -22,3 +22,6 @@ GraphQL includes reusable units called fragments. Fragments let you construct se
 
 Example - 
  let us look at two heroes side by side, along with their friends. You can imagine that such a query could quickly get complicated, because we would need to repeat the fields at least once - one for each side of the comparison.
+### express-grapgql
+
+graphqlhttp , it will funnel the schema into resolver (connects the schema and resolver together )
