@@ -16,3 +16,9 @@ One query and will get required fields
 Resolver 👍 
 Passing data between resolvers
 a **context** is a mutable Object that is provided to all resolvers. It’s created and destroyed between every request. It is a great place to store common Auth data, common models/fetchers for APIs and databases, etc. At PayPal, we’re a big Node.js shop w/ infrastructure built on Express, so we store Express’ req in there.
+
+### Fragments
+GraphQL includes reusable units called fragments. Fragments let you construct sets of fields, and then include them in queries where you need to.
+
+Example - 
+ let us look at two heroes side by side, along with their friends. You can imagine that such a query could quickly get complicated, because we would need to repeat the fields at least once - one for each side of the comparison.
