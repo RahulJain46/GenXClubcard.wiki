@@ -58,3 +58,46 @@ type Workout {
 type Query {
     agenda: [AgendaItem!]!
 }
+
+### Interface 
+Interfaces are abstract types that can be implemented by object types. An interface defines all of the fields that must be included in any object that implements it. Interfaces are a great way to organize code within your schema. This ensures that certain types always include specific fields that are queryable no matter what type is returned.
+
+query schedule {
+  agenda {
+    name
+    start
+    end
+    ...on Workout {
+      reps
+    }
+  }
+}
+
+scalar DataTime
+
+interface AgendaItem {
+    name: String!
+    start: DateTime!
+    end: DateTime!
+}
+
+type StudyGroup implements AgendaItem {
+    name: String!
+    start: DateTime!
+    end: DateTime!
+    participants: [User!]!
+    topic: String!
+}
+
+type Workout implements AgendaItem {
+    name: String!
+    start: DateTime!
+    end: DateTime!
+    reps: Int!
+}
+
+type Query {
+    agenda: [AgendaItem!]!
+}
+
+
