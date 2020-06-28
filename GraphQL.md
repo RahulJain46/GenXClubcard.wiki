@@ -101,3 +101,14 @@ type Query {
 }
 
 
+### Subsriptions
+we define the available subscriptions as fields on a custom object type. It will be up to us to make sure the subscriptions implement the PubSub design pattern along with some sort of real-time transport when we build the GraphQL service
+
+type Subscription {
+    newPhoto: Photo!
+    newUser: User!
+}
+A subscription is a great solution when it’s important to handle data in real time.
+
+
+
