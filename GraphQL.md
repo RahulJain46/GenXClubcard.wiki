@@ -28,3 +28,33 @@ graphqlhttp , it will funnel the schema into resolver (connects the schema and r
 ### Union type
 
 In GraphQL, a union type is a type that we can use to return one of several different types.
+
+query schedule {
+    agenda {
+        ...on Workout {
+            name
+            reps
+        }
+        ...on StudyGroup {
+            name
+            subject
+            students
+        }
+    }
+}
+union AgendaItem = StudyGroup | Workout
+
+type StudyGroup {
+    name: String!
+    subject: String
+    students: [User!]!
+}
+
+type Workout {
+    name: String!
+    reps: Int!
+}
+
+type Query {
+    agenda: [AgendaItem!]!
+}
