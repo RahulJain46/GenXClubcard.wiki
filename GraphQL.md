@@ -25,3 +25,6 @@ Example -
 ### express-grapgql
 
 graphqlhttp , it will funnel the schema into resolver (connects the schema and resolver together )
+### Union type
+
+In GraphQL, a union type is a type that we can use to return one of several different types.
