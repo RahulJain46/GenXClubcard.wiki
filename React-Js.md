@@ -57,4 +57,13 @@ Currying is the process of breaking down a function into a series of functions t
 * useCallback()-
 * Should we move the function outside of the function scope, it will be good but it won’t have reference to the setCount function. This is where useCallback comes in, we will pass the function-props to the useCallback and specify the dependency, the useCallback hook returns a memoized version of the function-prop
 
+### Tools for Optimizing Performance in ReactJS
+1. Profiler, a new component in React, developed by B. Vaughn offers a way to measure how many times your components get re-rendered and how much time and resources that rendering takes
+2.  React Developer tools
+3. Bit.dev - 
+Bit is a great tool for sharing, organizing and reusing components
+ publish and organize our performance-optimized components to a shared collection (at bit.dev), for future reuse. This way we make sure we both build using best practices and speed up development by maximizing code reuse.
+4. Performance timeline (Browser profiling)
+It is particularly useful for visually identifying components that are egregiously re-rendering. It is very helpful in identifying parts of the UI that updates unnecessarily and how often it occurs.
+
  
