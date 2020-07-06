@@ -42,19 +42,19 @@ If you see the same code is written in many places in your codebase there might 
 Currying is the process of breaking down a function into a series of functions that each take a single argument.
 
 ### Performance
-useMemo()
-Just like useMemo and React.PureComponent, React.memo() is used to memoize/cache functional components.
-windowing -you render only a small portion of the datasets at a time within the visible viewport of a browser, then the next data are rendered as the lists is scrolled (react-window and react-virtuaized)
-React.PureComponent optimizes our components by reducing the number of wasted renders. 
-It shallowly compares the fields of the previous props and state objects with the fields of the next props and state objects. It doesn’t just do the object reference comparison of them.
-Using reselect selectors
-Reselect library encapsulates the Redux state and checks the fields of the state and tells React when to render or not if the fields haven’t changed.
-Web worker - JS code runs on a single thread. Running a long process on the same thread will seriously affect the UI-rendering code, so the best bet is to move the process to another thread. This is done by Web workers. They are the gateway where we can create a thread and run it parallel to the main thread without hampering the UI-flow.
-Lazy loading - 
-it offered an easy and straight-forward approach to lazy-loading and code-splitting our React components.
-shouldComponentUpdate()-
-React provides a way for us to control the re-rendering of our components instead of the internal logic by React, it is the shouldComponentUpdate method. This shouldComponentUpdate is called whenever the component is being re-rendered, if it returns true then the component is re-rendered, if false the re-rendering is canceled.
-useCallback()-
-Should we move the function outside of the function scope, it will be good but it won’t have reference to the setCount function. This is where useCallback comes in, we will pass the function-props to the useCallback and specify the dependency, the useCallback hook returns a memoized version of the function-prop
+* useMemo()
+* Just like useMemo and React.PureComponent, React.memo() is used to memoize/cache functional components.
+* windowing -you render only a small portion of the datasets at a time within the visible viewport of a browser, then the next data are rendered as the lists is scrolled (react-window and react-virtuaized)
+* React.PureComponent optimizes our components by reducing the number of wasted renders. 
+* It shallowly compares the fields of the previous props and state objects with the fields of the next props and state objects. It doesn’t just do the object reference comparison of them.
+* Using reselect selectors
+* Reselect library encapsulates the Redux state and checks the fields of the state and tells React when to render or not if the fields haven’t changed.
+* Web worker - JS code runs on a single thread. Running a long process on the same thread will seriously affect the UI-rendering code, so the best bet is to move the process to another thread. This is done by Web workers. They are the gateway where we can create a thread and run it parallel to the main thread without hampering the UI-flow.
+* Lazy loading - 
+* it offered an easy and straight-forward approach to lazy-loading and code-splitting our React components.
+* shouldComponentUpdate()-
+* React provides a way for us to control the re-rendering of our components instead of the internal logic by React, it is the shouldComponentUpdate method. This shouldComponentUpdate is called whenever the component is being re-rendered, if it returns true then the component is re-rendered, if false the re-rendering is canceled.
+* useCallback()-
+* Should we move the function outside of the function scope, it will be good but it won’t have reference to the setCount function. This is where useCallback comes in, we will pass the function-props to the useCallback and specify the dependency, the useCallback hook returns a memoized version of the function-prop
 
  
