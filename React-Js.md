@@ -66,4 +66,9 @@ Bit is a great tool for sharing, organizing and reusing components
 4. Performance timeline (Browser profiling)
 It is particularly useful for visually identifying components that are egregiously re-rendering. It is very helpful in identifying parts of the UI that updates unnecessarily and how often it occurs.
 
- 
+ ### React hooks
+UseReducer - 
+it is a hook that is used for state management in react 
+it is related to reducer function
+UseReducer - reducer fund and initial state
+reducer funct - current state and action
