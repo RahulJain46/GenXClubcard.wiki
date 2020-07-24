@@ -14,4 +14,14 @@ Function.prototype.mybind = function (context) {
 Closure builds on this approach: for variables we need to use over time, instead of placing them in larger outer scopes, we can encapsulate (more narrowly scope) them but still preserve access from inside functions, for broader use. Functions remember these referenced scoped variables via closure.
 Only functions have closure.
 For closure to be observed, a function must be invoked, and specifically it must be invoked in a different branch of the scope chain from where it was originally defined.
+We're now ready to define closure:
 
+Closure is observed when a function uses variable(s) from outer scope(s) even while running in a scope where those variable(s) wouldn't be accessible.
+
+* The key parts of this definition are:
+
+* Must be a function involved
+
+* Must reference at least one variable from an outer scope
+
+* Must be invoked in a different branch of the scope chain from the variable(s)
