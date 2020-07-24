@@ -27,3 +27,15 @@ Closure is observed when a function uses variable(s) from outer scope(s) even wh
 * Must be invoked in a different branch of the scope chain from the variable(s)
 1. Since closure is inherently tied to a function instance, its closure over a variable lasts as long as there is still a reference to that function.
 1. Closure can unexpectedly prevent the GC of a variable that you're otherwise done with, which leads to run-away memory usage over time.
+
+We explored two models for mentally tackling closure:
+
+* Observational: closure is a function instance remembering its outer variables even as that function is passed to and invoked in other scopes.
+
+* Implementational: closure is a function instance and its scope environment preserved in-place while any references to it are passed around and invoked from other scopes.
+
+Summarizing the benefits to our programs:
+
+1. Closure can improve efficiency by allowing a function instance to remember previously determined information instead of having to compute it each time.
+
+1. Closure can improve code readability, bounding scope-exposure by encapsulating variable(s) inside function instances, while still making sure the information in those variables is accessible for future use. The resultant narrower, more specialized function instances are cleaner to interact with, since the preserved information doesn't need to be passed in every invocation.
