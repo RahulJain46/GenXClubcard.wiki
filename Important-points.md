@@ -1,0 +1,2 @@
+1. It is important to unsubscribe or clean up the function or component because it will lead to memory leak . Like in closure if long list or array will be preserved , we should manually discard it .
+2 .
