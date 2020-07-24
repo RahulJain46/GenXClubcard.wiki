@@ -25,3 +25,5 @@ Closure is observed when a function uses variable(s) from outer scope(s) even wh
 * Must reference at least one variable from an outer scope
 
 * Must be invoked in a different branch of the scope chain from the variable(s)
+1. Since closure is inherently tied to a function instance, its closure over a variable lasts as long as there is still a reference to that function.
+1. Closure can unexpectedly prevent the GC of a variable that you're otherwise done with, which leads to run-away memory usage over time.
