@@ -67,8 +67,10 @@ Bit is a great tool for sharing, organizing and reusing components
 It is particularly useful for visually identifying components that are egregiously re-rendering. It is very helpful in identifying parts of the UI that updates unnecessarily and how often it occurs.
 
  ### React hooks
-UseReducer - 
+## UseReducer - 
 it is a hook that is used for state management in react 
 it is related to reducer function
 UseReducer - reducer fund and initial state
 reducer funct - current state and action
+## UseRef - 
+Refs in React give us a means of storing mutable values throughout a component’s lifecycle, and are often used for interacting with the DOM without the need of re-rendering a component. In other words, we do not need to rely on state management to update an element with Refs.
