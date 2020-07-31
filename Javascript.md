@@ -63,3 +63,22 @@ myObject.a; // 2
 * Object.seal(..) creates a "sealed" object, which means it takes an existing object and essentially calls Object.preventExtensions(..) on it, but also marks all its existing properties as configurable:false.
 So, not only can you not add any more properties, but you also cannot reconfigure or delete any existing properties (though you can still modify their values).
 * Object.freeze(..) creates a frozen object, which means it takes an existing object and essentially calls Object.seal(..) on it, but it also marks all "data accessor" properties as writable:false, so that their values cannot be changed.
+## Existence
+
+("a" in myObject);				// true
+("b" in myObject);				// false
+
+myObject.hasOwnProperty( "a" );	// true
+myObject.hasOwnProperty( "b" );	// false
+The in operator will check to see if the property is in the object, or if it exists at any higher level of the [[Prototype]] chain object traversal
+By contrast, hasOwnProperty(..) checks to see if only myObject has the property or not, and will not consult the [[Prototype]] chain. 
+
+Whereas in vs. hasOwnProperty(..) differ in whether they consult the [[Prototype]] chain or not, Object.keys(..) and Object.getOwnPropertyNames(..) both inspect only the direct object specified.
+
+
+
+##  forEach() and map()
+The returning value - he forEach() method returns undefined and map() returns a new array with the transformed elements
+Ability to chain other methods- Map -> chainable, forEach()->can't chain able
+map() relies on immutability , forEach() is a mutator method.
+1. Performance Speed - for loop < map < foreach
