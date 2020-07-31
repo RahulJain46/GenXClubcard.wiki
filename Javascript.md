@@ -54,4 +54,12 @@ Object.defineProperty( myObject, "a", {
 
 myObject.a; // 2
 
-Object.getOwnPropertyDescriptor( myObject, "a" );
+* Object.getOwnPropertyDescriptor( myObject, "a" );
+* The ability for you to change the value of a property is controlled by writable.
+* configurable:false prevents is the ability to use the delete operator to remove an existing property.
+*  if you have a special property you want to hide from enumeration, set it to enumerable:false
+* By combining writable:false and configurable:false, you can essentially create a constant 
+* If you want to prevent an object from having new properties added to it, but otherwise leave the rest of the object's properties alone, call Object.preventExtensions(..)
+* Object.seal(..) creates a "sealed" object, which means it takes an existing object and essentially calls Object.preventExtensions(..) on it, but also marks all its existing properties as configurable:false.
+So, not only can you not add any more properties, but you also cannot reconfigure or delete any existing properties (though you can still modify their values).
+* Object.freeze(..) creates a frozen object, which means it takes an existing object and essentially calls Object.seal(..) on it, but it also marks all "data accessor" properties as writable:false, so that their values cannot be changed.
