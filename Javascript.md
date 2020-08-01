@@ -87,3 +87,10 @@ map() relies on immutability , forEach() is a mutator method.
 ## forEach(..) will iterate over all values in the array, and ignores any callback return values. every(..) keeps going until the end or the callback returns a false (or "falsy") value, whereas some(..) keeps going until the end or the callback returns a true (or "truthy") value.
 
 These special return values inside every(..) and some(..) act somewhat like a break statement inside a normal for loop, in that they stop the iteration early before it reaches the end
+
+## this All Makes Sense Now!
+this binding, we have to understand the call-site: the location in code where a function is called (not where it's declared).
+### Default Binding
+If strict mode is in effect, the global object is not eligible for the default binding, so the this is instead set to undefined.
+### Implicit Binding
+the implicit binding rule says that it's that object which should be used for the function call's this binding.
