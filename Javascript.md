@@ -82,3 +82,8 @@ The returning value - he forEach() method returns undefined and map() returns a 
 Ability to chain other methods- Map -> chainable, forEach()->can't chain able
 map() relies on immutability , forEach() is a mutator method.
 1. Performance Speed - for loop < map < foreach
+
+
+## forEach(..) will iterate over all values in the array, and ignores any callback return values. every(..) keeps going until the end or the callback returns a false (or "falsy") value, whereas some(..) keeps going until the end or the callback returns a true (or "truthy") value.
+
+These special return values inside every(..) and some(..) act somewhat like a break statement inside a normal for loop, in that they stop the iteration early before it reaches the end
