@@ -94,3 +94,18 @@ this binding, we have to understand the call-site: the location in code where a 
 If strict mode is in effect, the global object is not eligible for the default binding, so the this is instead set to undefined.
 ### Implicit Binding
 the implicit binding rule says that it's that object which should be used for the function call's this binding.
+### array map implementation
+
+`Array.prototype.mymap = function(callback) {`
+  `const arry = [];`
+  `for (let i = 0; i < this.length; i++) {`
+    `arry.push(callback(this[i], i, this));`
+  `}`
+  `return arry;`
+`};`
+
+`const sample = [1, 2, 3];`
+`sample.mymap((val, index, array) => {`
+  `console.log(val);`
+  `return val * 2;`
+`});`
