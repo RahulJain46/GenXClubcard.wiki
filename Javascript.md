@@ -13,6 +13,7 @@ Function.prototype.mybind = function (context) {
 ### closure
 Closure builds on this approach: for variables we need to use over time, instead of placing them in larger outer scopes, we can encapsulate (more narrowly scope) them but still preserve access from inside functions, for broader use. Functions remember these referenced scoped variables via closure.
 Only functions have closure.
+
 For closure to be observed, a function must be invoked, and specifically it must be invoked in a different branch of the scope chain from where it was originally defined.
 We're now ready to define closure:
 
@@ -112,4 +113,6 @@ the implicit binding rule says that it's that object which should be used for th
 
 ## ES6
 ### Let and const
-Constants are not a restriction on the value itself, but on the variable's assignment of that value. In other words, the value is not frozen or immutable because of const, just the assignment of it. If the value is complex, such as an object or array, the contents of the value can still be modified
+Constants are not a restriction on the value itself, but on the variable's assignment of that value. In other words, the value is not frozen or immutable because of const, just the assignment of it. If the value is complex, such as an object or array, the contents of the value can still be modified.
+The a variable doesn't actually hold a constant array; rather, it holds a constant reference to the array. The array itself is freely mutable.
+Warning: Assigning an object or array as a constant means that value will not be able to be garbage collected until that constant's lexical scope goes away, as the reference to the value can never be unset. That may be desirable, but be careful if it's not your intent!
