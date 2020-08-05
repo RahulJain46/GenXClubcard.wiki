@@ -109,3 +109,7 @@ the implicit binding rule says that it's that object which should be used for th
   `console.log(val);`
   `return val * 2;`
 `});`
+
+## ES6
+### Let and const
+Constants are not a restriction on the value itself, but on the variable's assignment of that value. In other words, the value is not frozen or immutable because of const, just the assignment of it. If the value is complex, such as an object or array, the contents of the value can still be modified
