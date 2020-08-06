@@ -66,6 +66,17 @@ Bit is a great tool for sharing, organizing and reusing components
 4. Performance timeline (Browser profiling)
 It is particularly useful for visually identifying components that are egregiously re-rendering. It is very helpful in identifying parts of the UI that updates unnecessarily and how often it occurs.
 
+### Code -spliting
+The best way to introduce code-splitting into your app is through the dynamic import()
+import("./math").then(math => {
+  console.log(math.add(16, 26));
+});
+
+React.lazy takes a function that must call a dynamic import(). This must return a Promise which resolves to a module with a default export containing a React component.
+
+The lazy component should then be rendered inside a Suspense component, which allows us to show some fallback content (such as a loading indicator) while we’re waiting for the lazy component to load.
+
+
  ### React hooks
 ## UseReducer - 
 it is a hook that is used for state management in react 
