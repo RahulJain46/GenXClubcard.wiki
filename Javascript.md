@@ -116,3 +116,6 @@ the implicit binding rule says that it's that object which should be used for th
 Constants are not a restriction on the value itself, but on the variable's assignment of that value. In other words, the value is not frozen or immutable because of const, just the assignment of it. If the value is complex, such as an object or array, the contents of the value can still be modified.
 The a variable doesn't actually hold a constant array; rather, it holds a constant reference to the array. The array itself is freely mutable.
 Warning: Assigning an object or array as a constant means that value will not be able to be garbage collected until that constant's lexical scope goes away, as the reference to the value can never be unset. That may be desirable, but be careful if it's not your intent!
+## The super reference in the o2.foo() method is locked statically to o2, and specifically to the [[Prototype]] of o2. super here would basically be Object.getPrototypeOf(o2) -- resolves to o1 of course -- which is how it finds and calls o1.foo().
+## Template Literals
+var greeting = `Hello ${name}!`;
