@@ -159,3 +159,5 @@ Bar.prototype = new Foo() does in fact create a new object which is duly linked 
 So, we're left with using Object.create(..) to make a new object that's properly linked, but without having the side-effects of calling Foo(..). The slight downside is that we have to create a new object, throwing the old one away, instead of modifying the existing default object we're provided.
 
 It would be nice if there was a standard and reliable way to modify the linkage of an existing object. Prior to ES6, there's a non-standard and not fully-cross-browser way, via the .__proto__ property, which is settable. ES6 adds a Object.setPrototypeOf(..) helper utility, which does the trick in a standard and predictable way.
+
+Object linkage - Object.getPrototypeOf( a ) === Foo.prototype;
