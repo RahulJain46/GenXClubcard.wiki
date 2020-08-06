@@ -191,3 +191,11 @@ var a = new Bar( "a", "obj a" );
 
 a.myName(); // "a"
 a.myLabel(); // "obj a"
+## Object.create() Polyfilled
+`if (!Object.create) {
+	Object.create = function(o) {
+		function F(){}
+		F.prototype = o;
+		return new F();
+	};
+}`
