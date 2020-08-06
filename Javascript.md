@@ -119,3 +119,7 @@ Warning: Assigning an object or array as a constant means that value will not be
 ## The super reference in the o2.foo() method is locked statically to o2, and specifically to the [[Prototype]] of o2. super here would basically be Object.getPrototypeOf(o2) -- resolves to o1 of course -- which is how it finds and calls o1.foo().
 ## Template Literals
 var greeting = `Hello ${name}!`;
+
+## class
+[[Prototype]] delegation link between two function prototypes -- commonly mislabeled "inheritance" or confusingly labeled "prototype inheritance" -- using the class-oriented familiar terminology extends
+In the constructor, super automatically refers to the "parent constructor,"
