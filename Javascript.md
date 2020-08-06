@@ -123,3 +123,16 @@ var greeting = `Hello ${name}!`;
 ## class
 [[Prototype]] delegation link between two function prototypes -- commonly mislabeled "inheritance" or confusingly labeled "prototype inheritance" -- using the class-oriented familiar terminology extends
 In the constructor, super automatically refers to the "parent constructor,"
+
+## Object prototype - 
+
+Let's illustrate:
+
+function Foo() {
+	// ...
+}
+
+var a = new Foo();
+
+Object.getPrototypeOf( a ) === Foo.prototype; // true
+When a is created by calling new Foo(), one of the things (see Chapter 2 for all four steps) that happens is that a gets an internal [[Prototype]] link to the object that Foo.prototype is pointing at.
