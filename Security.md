@@ -55,3 +55,9 @@ Content-Security-Policy: policy
 Content-Security-Policy: default-src 'self'
 Content-Security-Policy: default-src 'self' *.trusted.com
 Content-Security-Policy: default-src 'self'; img-src *; media-src media1.com media2.com; script-src userscripts.example.com
+
+## Cross-Site Request Forgery (CSRF):
+### anti-forgery token.
+It is usually keyed to the user, so it's unique to them, and it is usually also accompanied by a cookie which is paired to the token in the form and then both pieces of data get sent with the request and validated on the server. Now if they don't match together or if the token is not the right one for the user, then the request is rejected. So really, what all this does is adds essential randomness into the request, and it's randomness that the attacker cannot discover themselves, so they can't, say, write JavaScript to go and pull an individual user's token from the website or they can't use any other means of hijacking it assuming the token has been properly secured. 
+-validating the referrer.
+And you've got to remember, that referrer gets attached to every single request the browser makes. So checking that the referrer is not from a malicious source is one easy defence. there are controls across cross-origin resource sharing
