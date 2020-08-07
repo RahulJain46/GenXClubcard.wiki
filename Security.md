@@ -30,3 +30,28 @@ Note: Even when parameterized, stored procedures can still introduce SQL injecti
 * Ensure registration, credential recovery, and API pathways are hardened against account enumeration attacks by using the same messages for all outcomes.
 * Limit or increasingly delay failed login attempts. Log all failures and alert administrators when credential stuffing, brute force, or other attacks are detected.
 * Use a server-side, secure, built-in session manager that generates a new random session ID with high entropy after login. 
+
+## Sensitive Data Exposure
+Rather than directly attacking crypto, attackers steal keys, execute man-in-the-middle attacks, or steal clear text data off the server, while in transit, or from the user’s client, e.g. browser. A manual attack is generally required. Previously retrieved password databases could be brute forced
+### Prevent =
+* Classify data processed, stored or transmitted by an application. Identify which data is sensitive according to privacy laws, regulatory requirements, or business needs.
+* Apply controls as per the classification.
+* Don’t store sensitive data unnecessarily.
+* Make sure to encrypt all sensitive data at rest.
+* Ensure up-to-date and strong standard algorithms, protocols, and keys are in place; use proper key management.
+## Cross-Site Scripting (XSS)
+XSS allows attackers to execute scripts in the victim’s browser which can hijack user sessions, deface web sites, or redirect the user to malicious sites.
+social media is a real easy one, spread it around via Twitter, URL shorteners is another one. Once you see something like a Bitly address, you've got no idea what is actually in the URL. And besides, URLs have so much information in them these days that it's very hard for your average User to tell if one is potentially malicious or not.
+### Prevent - 
+Using frameworks that automatically escape XSS by design, such as the latest Ruby on Rails, React JS.
+Escaping untrusted HTTP request data based on the context in the HTML output (body, attribute, JavaScript, CSS, or URL) will resolve Reflected and Stored XSS vulnerabilities. 
+1 .  Use escaping/encoding
+2. Sanitize HTML
+3. Set the HttpOnly flag
+4 .Use a Content Security Policy
+You can use the Content-Security-Policy HTTP header to specify your policy, like this:
+Content-Security-Policy: policy
+- all content to come from the site's own origin
+Content-Security-Policy: default-src 'self'
+Content-Security-Policy: default-src 'self' *.trusted.com
+Content-Security-Policy: default-src 'self'; img-src *; media-src media1.com media2.com; script-src userscripts.example.com
