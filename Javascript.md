@@ -269,3 +269,12 @@ It is used to make an object immutable.
 <noscript> tag to detect javascript disabled or not.
 ### Object.values and Object.entries method
 it returns an array of values- Object.values instead [key,value] pairs - Object.entries
+### a thunk function
+A thunk is just a function which delays the evaluation of the value. It doesn’t take any arguments but gives the value whenever you invoke the thunk. i.e, It is used not to execute now but it will be sometime in the future.
+### disable right click in the web page
+The right click on the page can be disabled by returning false from the oncontextmenu attribute on the body element.
+
+<body oncontextmenu="return false;">
+
+### cancel a fetch request
+the new AbortController from js specification allows you to use a signal to abort one or multiple fetch calls. 
