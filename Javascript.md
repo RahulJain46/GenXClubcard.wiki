@@ -240,3 +240,30 @@ fallback -
     `return fBound;`
   `};`
 `}`
+
+##  check if a key exists in an object
+"key" in obj
+obj.hasOwnProperty("key") : You can use hasOwnProperty to particularly test for properties of the object instance (and not inherited properties)
+
+loop through or enumerate javascript object - 
+for-in loop to loop through javascript object. You can also make sure that the key you get is an actual property of an object, and doesn't come from the prototype using hasOwnProperty method.
+## test for an empty object
+Object.entities(obj).length===0 && obj.constructor ===  Object
+Object.keys(obj).length === 0 && obj.constructor === Object 
+`function isEmpty(obj) {`
+  `for(var prop in obj) {`
+    `if(obj.hasOwnProperty(prop)) {`
+      `return false;`
+    `}`
+  `}`
+
+  `return JSON.stringify(obj) === JSON.stringify({});`
+
+### difference between proto and prototype
+The __proto__ object is the actual object that is used in the lookup chain to resolve methods, etc. Whereas prototype is the object that is used to build __proto__ when you create an object with new
+### freeze method
+The freeze() method is used to freeze an object. Freezing an object does not allow adding new properties to an object,prevents from removing and prevents changing the enumerability, configurability, or writability of existing properties. i.e, It returns the passed object and does not create a frozen copy.
+It is used for freezing objects and arrays.
+It is used to make an object immutable.
+### detect javascript disabled in the page
+<noscript> tag to detect javascript disabled or not.
