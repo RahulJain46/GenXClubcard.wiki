@@ -267,3 +267,5 @@ It is used for freezing objects and arrays.
 It is used to make an object immutable.
 ### detect javascript disabled in the page
 <noscript> tag to detect javascript disabled or not.
+### Object.values and Object.entries method
+it returns an array of values- Object.values instead [key,value] pairs - Object.entries
