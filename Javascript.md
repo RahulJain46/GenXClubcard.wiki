@@ -278,3 +278,28 @@ The right click on the page can be disabled by returning false from the oncontex
 
 ### cancel a fetch request
 the new AbortController from js specification allows you to use a signal to abort one or multiple fetch calls. 
+
+## Types (typeof) - `
+build in types - 
+Undefined 
+object - non primitive 
+string
+number
+null
+symbol
+boolean
+
+// Function a with the length 2 as it is taking two arguments
+function a(b,c) {
+	/* .. */
+}
+a.length; // 2
+
+### undefined vs "undeclared"
+var a;
+typeof a -> undefined
+typeof b -> undefined
+b -> undeclared 
+
+### reference vs value 
+Simple scalar primitives (strings, numbers, etc.) are assigned/passed by value-copy, but compound values (objects, etc.) are assigned/passed by reference-copy. References are not like references/pointers in other languages -- they're never pointed at other variables/references, only at the underlying values.
