@@ -303,3 +303,16 @@ b -> undeclared
 
 ### reference vs value 
 Simple scalar primitives (strings, numbers, etc.) are assigned/passed by value-copy, but compound values (objects, etc.) are assigned/passed by reference-copy. References are not like references/pointers in other languages -- they're never pointed at other variables/references, only at the underlying values.
+
+### Hoisting : 
+Javascript code is executed in two phases- 
+1. Memory allocation (declaration phase)- The compiler read the code line by line and allocate the memory for variables and function in a execution context ( where code is being executed that could be global scope or functional scope ).
+Function memory allocation is ahead of variables .
+Function are of two types - 
+1.1 Function expression - Function is assigned to a variable 
+1.2 Function declaration - Function , starts with function key 🔑  word .
+A declared function is “saved for later use”, and will be executed later, when it is invoked (called).
+**Function declarations load before any code is executed while Function expressions load only when the interpreter reaches that line of code.**
+2. Code execution ( execution phase ) - execute the function and return the thread to caller or assign the value to variable which is declared in memory allocation phase 
+
+Similar to the var statement, function declarations are hoisted to the top of other code. Function expressions aren’t hoisted, which allows them to retain a copy of the local variables from the scope where they were defined.
