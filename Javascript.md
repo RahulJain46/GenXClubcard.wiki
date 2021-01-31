@@ -316,3 +316,16 @@ A declared function is “saved for later use”, and will be executed later, wh
 2. Code execution ( execution phase ) - execute the function and return the thread to caller or assign the value to variable which is declared in memory allocation phase 
 
 Similar to the var statement, function declarations are hoisted to the top of other code. Function expressions aren’t hoisted, which allows them to retain a copy of the local variables from the scope where they were defined.
+### Event Bubbling vs Capturing
+Event Bubbling is the mechanism where an event propagates up to the root element through the leaf elements of HTML DOM. The event is first captured and handled by the innermost element and then propagated to outer elements
+htmlElement.addEventListener(..., true)
+when set false (default): handler is set on the bubbling phase
+when set true: handler is set on the capturing phase
+Event Capturing is the mechanism where an event propagate from the root element to the leaf elements of HTML DOM. The event is first captured and handled by the outermost element and then propagated to inner elements
+### event.stopPropagation()
+An Event handler can stop the event by calling event.stopPropagation(), handler can decide that the event has been fully processed and stop the bubbling using the event.stopPropagation() method.
+### event. stopImmediatePropagation()
+To stop the bubbling and prevent handlers on the current element from running, there’s a method event.stopImmediatePropagation(). After it no other handlers execute
+### event.preventDefault() : stops the default action of an element from happening
+Prevent a submit button from submitting a form
+Prevent a link from following the URL
