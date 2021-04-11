@@ -12,3 +12,5 @@ HTTPS is a secure form of the HTTP protocol. It wraps an encrypted layer around 
 The process involves a series of messages that go back and forth between the client and server. The process starts with initiating a connection. After that a process known as TCP slow start kicks in. At this point data is passed between the two parties via data packets and often requires multiple round trips.
 
 https://blog.logrocket.com/how-browser-rendering-works-behind-the-scenes-6782b0e8fb10/
+
+network protocol describes a style of communication over a network.
