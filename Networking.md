@@ -13,4 +13,9 @@ The process involves a series of messages that go back and forth between the cli
 
 https://blog.logrocket.com/how-browser-rendering-works-behind-the-scenes-6782b0e8fb10/
 
-network protocol describes a style of communication over a network.
+Network protocol describes a style of communication over a network.
+
+The Hypertext Transfer Protocol (HTTP) is a protocol for retrieving named resources (chunks of information, such as web pages or pictures). 
+HTTP treats the network as a streamlike device into which you can put bits and have them arrive at the correct destination in the correct order. 
+The Transmission Control Protocol (TCP) is a protocol that addresses this problem. All Internet-connected devices “speak” it, and most communication on the Internet is built on top of it.
+
