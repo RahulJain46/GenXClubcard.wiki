@@ -85,3 +85,22 @@ UseReducer - reducer fund and initial state
 reducer funct - current state and action
 ## UseRef - 
 Refs in React give us a means of storing mutable values throughout a component’s lifecycle, and are often used for interacting with the DOM without the need of re-rendering a component. In other words, we do not need to rely on state management to update an element with Refs.
+
+### useEffect- 
+
+useEffect(()=>{
+  console.log("yes)
+})
+
+// Description - whenever component will render-> the useeffect will be called.
+
+useEffect(()=>{
+  console.log("yes)
+},[])
+
+useEffect(()=>{
+  console.log("yes)
+},["test"])
+
+// Description - on the first time component loads , the useEeffect will be called . This is because the second parameter which we have passed that is array does not have a variable which changes .
+
