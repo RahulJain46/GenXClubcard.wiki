@@ -104,3 +104,8 @@ useEffect(()=>{
 
 // Description - on the first time component loads , the useEeffect will be called . This is because the second parameter which we have passed that is array does not have a variable which changes .
 
+### Context
+Context provides a way to pass data through the component tree without having to pass props down manually at every level.
+When to use :
+Context is designed to share data that can be considered “global” for a tree of React components, such as the current authenticated user, theme, or preferred language.
+Context is primarily used when some data needs to be accessible by many components at different nesting levels. Apply it sparingly because it makes component reuse more difficult.
