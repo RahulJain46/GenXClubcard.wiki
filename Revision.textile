@@ -134,3 +134,25 @@ Variant 2
     return nums[start]
 
 };</code></pre>
+
+14th May
+
+<pre><code>let name = {
+  firstname: "Akshay",
+  lastname: "Saini"
+}
+
+let printName = function (hometown, state, country) {
+  console.log(this.firstname + " " + this.lastname + " , " + hometown + ", " + state + ", " + country);
+}
+Function.prototype.mybind = function(...args){
+  let obj = this,
+    params = args.slice(1);
+  return function (...args2) {
+    obj.apply(args[0], [...params, ...args2]);
+  }
+}
+
+let printMyName2 = printName.mybind(name, "Dehradun", "Uttarakhand");
+printMyName2( "India");
+</code></pre>
