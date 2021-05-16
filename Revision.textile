@@ -156,3 +156,28 @@ Function.prototype.mybind = function(...args){
 let printMyName2 = printName.mybind(name, "Dehradun", "Uttarakhand");
 printMyName2( "India");
 </code></pre>
+
+Object vs Map : https://medium.com/@bretcameron/how-javascript-maps-can-make-your-code-faster-90f56bf61d9d
+
+Sort Array by Increasing Frequency
+<pre><code>var frequencySort = function(nums) {
+    let newMap = new Map()
+    for(let i=0; i< nums.length;i++){
+          if(newMap.get(nums[i])){
+               newMap.set(nums[i],newMap.get(nums[i])+1)
+          }else {
+              newMap.set(nums[i],1)
+          }
+    }
+    let arr = Array.from(newMap).sort((a,b) => a[1]-b[1] || b[0]-a[0]);
+    let arr2= []
+    for(let i =0; i<arr.length; i++){
+          let count = arr[i][1]
+          while(count > 0){
+              arr2.push(arr[i][0])
+              count--  
+         } 
+    }
+    return arr2
+    
+};</code></pre>
