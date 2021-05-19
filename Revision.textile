@@ -181,3 +181,17 @@ Sort Array by Increasing Frequency
     return arr2
     
 };</code></pre>
+https://leetcode.com/problems/two-sum/
+Two Sum : hashmap
+
+<pre><code>var twoSum = function(nums, target) {
+    let newMap = new Map()
+    for(let i=0;i<nums.length;i++){
+       if(newMap.get(target - nums[i]) !== undefined){
+           return [i,newMap.get(target - nums[i])]
+       }else {
+           newMap.set(nums[i],i)
+       }
+    }
+   
+};</code></pre>
