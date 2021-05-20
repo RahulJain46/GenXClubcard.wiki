@@ -195,3 +195,21 @@ Two Sum : hashmap
     }
    
 };</code></pre>
+
+Prime number : 
+<pre><code>function isPrime(num){
+   if(num ===1){
+     return false
+   }
+   if(num === 2){
+return true
+   }
+    for(let i =2;i*i<=num;i++){
+         if(num%i ===0){
+              console.log(i)
+              return false
+         }
+    }
+    return true
+}
+</code></pre>
