@@ -1,0 +1,5 @@
+### Session vs Token Based Authentication'
+Session -
+The session id is generated from the server after user logs in and stored on thee cookie on the user's browser. With each request we need to send session id and server will validate whether request is valid or not.
+
+
