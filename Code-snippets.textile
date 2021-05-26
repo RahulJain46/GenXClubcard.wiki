@@ -1,0 +1,66 @@
+// key points
+// in the derived class we can't use parent class properties without super keyword.
+// 
+ES5
+
+<pre><code>function Animal(legs){
+  this.legs = legs
+  this.walk = function(){
+    console.log(`walking ${this.legs}`)
+  }
+}
+
+function Bird(legs) {
+  // this is equivalent of super(legs)
+  Animal.call(this,legs)
+  this.fly = function(){
+     console.log(`flying with ${this.legs}`)
+  }
+}</code></pre>
+
+ES6
+
+// Base class is Animal 
+
+<pre><code>class Animal{
+  constructor(legs){
+      this.legs = legs
+  }
+  walk(){
+      console.log(`walking ${this.legs}`)
+  }
+}</code></pre>
+// Bird is the derived call from Animal
+
+<pre><code>class Bird extends Animal {
+   constructor(legs){
+    // super method will call parent class constructor and do the intialisation of properties
+      super(legs)
+      this.legs = legs
+   }
+   fly(){
+     console.log(`flying with ${this.legs}`)
+   }
+}</code></pre>
+
+<pre><code>class Bird extends Animal {
+   constructor(legs){
+    // super method will call parent class constructor and do the intialisation of properties
+      super(legs)
+      this.legs = legs
+   }
+   fly(){
+     console.log(`flying with ${this.legs}`)
+   }
+}
+
+class Dog extends Animal{
+   constructor(){
+      super(4)
+   }
+   walk(){
+    // call the method of the base class in the derived class, you use super.method()
+     super.walk()
+     console.log("go walking")
+   }
+}</code></pre>
