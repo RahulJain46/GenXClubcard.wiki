@@ -4,12 +4,14 @@ Every function, while executing has a reference to its current execution context
  when a function is called from global or window object . in the case of strict mode , this will be referred as undefined else window object.
 
  ### Implement polyfill for .bind function in JS
-Function.prototype.mybind = function (context) {
+
+<pre><code>Function.prototype.mybind = function (context) {
   let fn = this;
   return function () {
       fn.call(context)
   }
-};
+};</code></pre>
+
 ### closure
 Closure builds on this approach: for variables we need to use over time, instead of placing them in larger outer scopes, we can encapsulate (more narrowly scope) them but still preserve access from inside functions, for broader use. Functions remember these referenced scoped variables via closure.
 Only functions have closure.
@@ -50,6 +52,7 @@ Summarizing the benefits to our programs:
 ### Object
 ## Object.defineProperty
 ## Object.getOwnPropertyDescriptor
+<pre><code>
 var myObject = {};
 
 Object.defineProperty( myObject, "a", {
@@ -60,6 +63,8 @@ Object.defineProperty( myObject, "a", {
 } );
 
 myObject.a; // 2
+</code></pre>
+
 
 * Object.getOwnPropertyDescriptor( myObject, "a" );
 * The ability for you to change the value of a property is controlled by writable.
