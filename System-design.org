@@ -23,3 +23,4 @@ Message Passing
 Vertical scaling refers to scaling by adding more power (e.g. CPU, RAM) to an existing machine (also described as “scaling up”).
 1. Examples - MySql
 
+*** CAP theorem 
