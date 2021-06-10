@@ -1,0 +1,39 @@
+1. Decide the scope of problem 
+2. Write TO DOs and Not TO DOs
+3. Check with Interviewer
+
+What is the goal of the feature
+what are the non functional requirement 
+what is the data flow(api)/user flow
+what is the MVP
+
+what is the goal of web service
+target platform - mobile, desktop
+mobile first, needs design for desktop
+
+UI - Speed/Performance 
+1.preload/prefetch
+2.  code splitting
+3. caching/cdn
+4. lazy load
+5. auto pager
+6. service worker/offline
+7. SSR/initial data feed
+8. within viewport update
+
+
+about images : 
+1. compress
+2. lazy load/placeholder
+3. Progressive imagees
+4. use svg for icons
+5. caching / htt2
+
+about API 
+1. poll/web socket/ SSE
+2. api aggregation
+3. GraphQL
+4. Caching/http2
+
+
+
