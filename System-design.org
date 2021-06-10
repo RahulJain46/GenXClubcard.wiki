@@ -1,0 +1,25 @@
+*** Scaling Horizontally vs. Scaling Vertically
+
+The scalability of an application can be measured by the number of requests it can effectively support simultaneously. The point at which an application can no longer handle additional requests effectively is the limit of its scalability.
+
+Horizontal scaling means scaling by adding more machines to your pool of resources (also described as “scaling out”).
+#+BEGIN_QUOTE
+Database
+
+#+END_QUOTE
+#+BEGIN_QUOTE
+Downtime
+Low: multiple servers and automatic upgrades if one goes down
+#+END_QUOTE
+#+BEGIN_QUOTE
+Concurrency
+Low: can have issues with data consistency between servers (sharding considerations)
+#+END_QUOTE
+#+BEGIN_QUOTE
+Message Passing 
+#+END_QUOTE
+
+1. Examples. - Cassandra, MongoDb
+Vertical scaling refers to scaling by adding more power (e.g. CPU, RAM) to an existing machine (also described as “scaling up”).
+1. Examples - MySql
+
