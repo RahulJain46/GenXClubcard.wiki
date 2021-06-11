@@ -44,9 +44,31 @@ ACID i.e. atomic, consistent, isolated, Durable.
 1. Isolation means that all transactions will occur in isolation, one transaction will not be affected by another ongoing parallel transaction. This means the database should be able to process concurrent transactions without leading to inconsistency.
 1. Durability means that once a transaction has been completed the changes are permanently written to disk and won’t be lost in case of a system failure.
 
-*Relational DBMS* : Acid Properties (MySql),  good for updates, structured data.
+*Relational DBMS* 
+Acid Properties (MySql),  good for updates, structured data.
 *Non relational DB* : what of data you will store, and amount of query. MongoDb, couchbase.
 
-* consistency* : a guarantee that every node in a distributed cluster returns the same, most recent, successful write. consistency refers to every client having the same view of the data.
-* availability* : every non-failing node returns a response for all read and write requests in a reasonable amount of time.
-*partition tolerant * :  the system continues to function and upholds its consistency guarantees in spite of network partitions. network partitions are a fact of life. 
+#+BEGIN_QUOTE
+*consistency* 
+
+#+END_QUOTE
+#+BEGIN_QUOTE
+A guarantee that every node in a distributed cluster returns the same, most recent, successful write. consistency refers to every client having the same view of the data.
+
+#+END_QUOTE
+#+BEGIN_QUOTE
+*availability* 
+
+#+END_QUOTE
+#+BEGIN_QUOTE
+Every non-failing node returns a response for all read and write requests in a reasonable amount of time.
+
+#+END_QUOTE
+#+BEGIN_QUOTE
+*partition tolerant* 
+
+#+END_QUOTE
+#+BEGIN_QUOTE
+The system continues to function and upholds its consistency guarantees in spite of network partitions. network partitions are a fact of life.
+#+END_QUOTE
+ 
