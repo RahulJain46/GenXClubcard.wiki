@@ -24,3 +24,26 @@ Vertical scaling refers to scaling by adding more power (e.g. CPU, RAM) to an ex
 1. Examples - MySql
 
 *** CAP theorem 
+
+
+Factors to decide : 
+1. Structure of the data
+1. Query pattern
+1. Amount or scale that you need to handle
+////
+1. Caching : Redis
+1. File Storage : Blob storage, Amazon S3 ( images/videos)
+1. CDN : delivers content in different geographical locations with reduced latency
+1. Storage offers Text search capability : Elasticsearch which can support fuzzy search
+
+*** SQL vs No SQL : 
+ACID i.e. atomic, consistent, isolated, Durable.
+
+1. Atomicity means that you can guarantee that all transactions will succeed either completely or not at all. It’s either all or nothing
+1. Consistency means that you can guarantee the database remains in a consistent state before and after the transaction. This concerns the correctness of the data.
+1. Isolation means that all transactions will occur in isolation, one transaction will not be affected by another ongoing parallel transaction. This means the database should be able to process concurrent transactions without leading to inconsistency.
+1. Durability means that once a transaction has been completed the changes are permanently written to disk and won’t be lost in case of a system failure.
+
+*Relational DBMS* : Acid Properties (MySql),  good for updates, structured data.
+*Non relational DB* : what of data you will store, and amount of query. MongoDb, couchbase.
+
