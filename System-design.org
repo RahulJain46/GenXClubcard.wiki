@@ -72,3 +72,16 @@ Every non-failing node returns a response for all read and write requests in a r
 The system continues to function and upholds its consistency guarantees in spite of network partitions. network partitions are a fact of life.
 #+END_QUOTE
  
+While doing system design below are the points to be considered :
+1. Optimise processes and increase thoughput using the same resource.: Vertical scaling
+2. Preparing beforehand during non peak hours
+3. Keep backup and avoid single point of failure .
+4. Buy more machines : horizontal scaling
+5. Microservice arch.
+6. Distributed system
+7. Load balancing.
+8. Decoupling
+9. Logging and metric calculations 
+10. Extensible 
+ 
+
