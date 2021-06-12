@@ -47,6 +47,8 @@ ACID i.e. atomic, consistent, isolated, Durable.
 *Relational DBMS* 
 Acid Properties (MySql),  good for updates, structured data.
 *Non relational DB* : what of data you will store, and amount of query. MongoDb, couchbase.
+No schema, insertion and query is fast , schema can easily change, build for scalability, not good in joins.
+
 
 #+BEGIN_QUOTE
 *consistency* 
