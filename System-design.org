@@ -84,4 +84,10 @@ While doing system design below are the points to be considered :
 9. Logging and metric calculations 
 10. Extensible 
  
-
+*Load balancing* refers to efficiently distributing incoming network traffic across a group of backend servers, also known as a server farm or server pool.
+Session Persistence
+Load Balancing Algorithms
+Round Robin – Requests are distributed across the group of servers sequentially.
+Least Connections – A new request is sent to the server with the fewest current connections to clients. The relative computing capacity of each server is factored into determining which one has the least connections.
+Least Time – Sends requests to the server selected by a formula that combines the
+fastest response time and fewest active connections. Exclusive to NGINX Plus.
