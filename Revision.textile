@@ -247,3 +247,14 @@ Given two strings s and t, return true if t is an anagram of s, and false otherw
     return true
     
 };</code></pre>
+*Missing number*
+https://leetcode.com/problems/missing-number/
+<pre><code>var missingNumber = function(nums) {
+    let n = nums.length
+    let actualSum = n*(n+1)/2
+    let sum =0
+    for(let i=0; i<nums.length;i++){
+        sum+=nums[i]
+    }
+    return actualSum - sum
+};</code></pre>
