@@ -213,3 +213,37 @@ return true
     return true
 }
 </code></pre>
+
+22nd June : 
+*Valid Anagram*
+Given two strings s and t, return true if t is an anagram of s, and false otherwise.
+"Link Question":https://leetcode.com/problems/valid-anagram/
+<pre><code>var isAnagram = function(s, t) {
+    let sArr = s.split("")
+    let tArr = t.split("")
+    let newMap = new Map()
+    let flag = false
+    if(sArr.length !== tArr.length){
+       return false
+       }
+    for(let i=0;i<sArr.length;i++){
+        if(newMap.get(sArr[i])){
+            newMap.set(sArr[i], newMap.get(sArr[i])+1)
+          }else {
+              newMap.set(sArr[i], 1)
+          }
+    }
+    for(let i=0;i<tArr.length;i++){
+        if(newMap.get(tArr[i])){
+            newMap.set(tArr[i], newMap.get(tArr[i])-1)
+          }else {
+              flag = true
+              break;
+          }
+    }
+    if(flag){
+       return false
+     }
+    return true
+    
+};</code></pre>
