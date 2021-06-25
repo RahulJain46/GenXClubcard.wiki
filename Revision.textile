@@ -258,3 +258,48 @@ https://leetcode.com/problems/missing-number/
     }
     return actualSum - sum
 };</code></pre>
+*25th June*
+_Sort Colors_
+*dutch national flag problem*
+"Link Question":https://leetcode.com/problems/sort-colors/
+solution 2
+<pre><code>var sortColors = function(nums) {
+    let zeros = 0;
+    let ones = 0;
+    let seconds = 0;
+    for(let i=0;i<nums.length;i++){
+        if(nums[i] === 0){
+             zeros++;
+           } else if(nums[i] === 1){
+                     ones++;
+                     } else if (nums[i] === 2){
+            seconds++
+        }
+    }
+    nums = nums.fill(0, 0, zeros)
+    nums=  nums.fill(1, zeros, zeros+ones)
+     nums = nums.fill(2, zeros+ ones, nums.length)
+};</code></pre>
+solution 1 
+<pre><code>var sortColors = function(nums) {
+   let low = 0
+   let mid =0
+   let high = nums.length-1
+   while(mid <= high){
+      if(nums[mid] === 0 ){
+         let temp = nums[mid] 
+         nums[mid] = nums[low]
+         nums[low] = temp
+         low++
+         mid++ 
+      }else if(nums[mid] === 1 ){
+          mid++
+        }else {
+         let temp = nums[mid] 
+         nums[mid] = nums[high]
+         nums[high] = temp
+         high--
+      }       
+  }
+   
+};</code></pre>
