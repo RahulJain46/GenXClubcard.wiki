@@ -303,3 +303,26 @@ solution 1
   }
    
 };</code></pre>
+
+29th June:
+*Intersection of two sorted arrays*
+<pre><code>function intersect(arr1, arr2) {
+  // your code here
+  let lengthArr1 = arr1.length
+  let lengthArr2 = arr2.length
+  let result = []
+  //let loopLength = lengthArr1 > lengthArr2 ? lengthArr2 : lengthArr1
+  for(let i=0,j =0;i < lengthArr1 && j < lengthArr2;){
+      if(arr1[i] === arr2[j]){
+          result.push(arr2[j])
+          i++
+          j++
+          
+      }else if(arr1[i]> arr2[j]){
+        j++
+      } else {
+          i++
+      }
+  }
+  return result
+}</code></pre>
