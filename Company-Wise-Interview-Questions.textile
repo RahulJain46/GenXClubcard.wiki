@@ -1,0 +1,37 @@
+*Adobe | Front End Developer*
+"Adobe URL":https://leetcode.com/discuss/interview-experience/1314290/Adobe-or-Front-End-Developer-or-Bangalore-or-May-2021
+*DS Algo*
+
+Find minimum depth in Binary Tree
+Find k consecutive subarray sum equal to s
+Find substring anagram in a big string
+Find pair who's sum equals to K
+Child Process and Parent Process, given K parent process.Delete all process for given parent process may include child and parent
+1GB data set and need to sort in 100mb ram.How I gonna approch this problem.
+
+*Design*
+Design chat system
+
+*UI*
+_JS_
+Difference between bubbling and capturing ?
+Caching web resources
+Event delegation
+
+_React_
+Design a component counter in React
+
+*Other*
+Standard question what you are looking and what is challenging work you done in past 4 years
+
+*Output*
+<pre><code> function foo() {
+ function bar() {
+  return 3
+ }
+ return bar;
+ function bar() {
+  return 8;
+ }
+ }
+ console.log(foo());</code></pre>
