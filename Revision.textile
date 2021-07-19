@@ -359,3 +359,18 @@ solution 1
   }
 }
 </code></pre>
+
+19th July 
+*Matrix Diagonal Sum*
+<pre><code>var diagonalSum = function(mat) {
+    let length = mat[0].length;
+    let sum=0
+    for(let i=0,j=length-1;i<length && j >= 0;i++,j--){
+           sum +=mat[i][j]
+           sum +=mat[i][i]
+    }
+    if(length%2 != 0){
+       sum -=mat[parseInt(length/2)][parseInt(length/2)]
+     }
+    return sum
+};</code></pre>
