@@ -374,3 +374,143 @@ solution 1
      }
     return sum
 };</code></pre>
+
+_DP_
+27th July
+*Knapsack*
+_recursion_
+<pre><code>
+let profits = [1, 6, 10, 16];
+let weight = [1, 2, 3, 5];
+let solveKnapsack1 = function(profits, weights, capacity) {
+  function knapsack(profits, weights, capacity, currentIndex) {
+    if (capacity <= 0 || currentIndex >= profits.length) {
+      return 0;
+    }
+    let profit1 = 0;
+    if (weights[currentIndex] <= capacity) {
+      profit1 =
+        profits[currentIndex] +
+        knapsack(
+          profits,
+          weights,
+          capacity - weights[currentIndex],
+          currentIndex + 1
+        );
+    }
+    let profit2 = knapsack(profits, weights, capacity, currentIndex + 1);
+    return Math.max(profit1, profit2);
+  }
+  return knapsack(profits, weights, capacity, 0);
+};
+</code></pre>
+_Top Down_
+<pre><code>
+let solveKnapsack2 = function(profits, weights, capacity) {
+  const dp = [];
+  function knapsack(profits, weights, capacity, currentIndex) {
+    if (capacity <= 0 || currentIndex >= profits.length) {
+      return 0;
+    }
+    dp[currentIndex] = dp[currentIndex] || [];
+    if (typeof dp[currentIndex][capacity] !== "undefined") {
+      return dp[currentIndex][capacity];
+    }
+    let profit1 = 0;
+    if (weights[currentIndex] <= capacity) {
+      profit1 =
+        profits[currentIndex] +
+        knapsack(
+          profits,
+          weights,
+          capacity - weights[currentIndex],
+          currentIndex + 1
+        );
+    }
+    let profit2 = knapsack(profits, weights, capacity, currentIndex + 1);
+    dp[currentIndex][capacity] = Math.max(profit1, profit2);
+    return dp[currentIndex][capacity];
+  }
+  return knapsack(profits, weights, capacity, 0);
+};</code></pre>
+
+_Botton up_
+<pre><code>
+function solveKnapsack3(profits, weights, capacity) {
+  if (
+    capacity === 0 ||
+    profits.length === 0 ||
+    weights.length !== profits.length
+  ) {
+    return 0;
+  }
+ let dp = Array(profits.length)
+    .fill(0)
+    .map(() => Array(capacity + 1).fill(0));
+  for (let c = 0; c <= capacity; c++) {
+    if (weights[0] <= c) {
+      dp[0][c] = profits[0];
+    }
+  }
+  for (let i = 1; i < profits.length; i++) {
+    for (let j = 1; j <= capacity; j++) {
+      let profit1 = 0;
+      let profit2 = 0;
+      if (weights[i] <= j) {
+        profit1 = profits[i] + dp[i - 1][j - weights[i]];
+      } else {
+        profit2 = dp[i - 1][j];
+      }
+      dp[i][j] = Math.max(profit1, profit2);
+    }
+  }
+  return dp[profits.length - 1][capacity];
+}
+</code></pre>
+
+_Find Element_
+<pre><code>
+function solveKnapsack(profits, weights, capacity) {
+  if (
+    capacity === 0 ||
+    profits.length === 0 ||
+    weights.length !== profits.length
+  ) {
+    return 0;
+  }
+ let dp = Array(profits.length)
+    .fill(0)
+    .map(() => Array(capacity + 1).fill(0));
+  for (let c = 0; c <= capacity; c++) {
+    if (weights[0] <= c) {
+      dp[0][c] = profits[0];
+    }
+  }
+  for (let i = 1; i < profits.length; i++) {
+    for (let j = 1; j <= capacity; j++) {
+      let profit1 = 0;
+      let profit2 = 0;
+      if (weights[i] <= j) {
+        profit1 = profits[i] + dp[i - 1][j - weights[i]];
+      } else {
+        profit2 = dp[i - 1][j];
+      }
+      dp[i][j] = Math.max(profit1, profit2);
+    }
+  }
+  let totalProfit = dp[profits.length - 1][capacity];
+  let remainingCapacity = capacity;
+  let selectedWeights = "";
+  for (let i = weights.length - 1; i > 0; i--) {
+    if (totalProfit !== dp[i - 1][remainingCapacity]) {
+      selectedWeights = `${weights[i]} ${selectedWeights}`;
+      totalProfit -= profits[i];
+      remainingCapacity -= weights[i];
+    }
+  }
+  if (totalProfit !== 0) {
+    selectedWeights = `${weights[0]} ${selectedWeights}`;
+  }
+  return dp[weights.length - 1][capacity];
+}
+</code></pre>
