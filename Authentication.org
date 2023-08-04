@@ -2,4 +2,8 @@
 Session -
 The session id is generated from the server after user logs in and stored on thee cookie on the user's browser. With each request we need to send session id and server will validate whether request is valid or not.
 
+*Token-based authentication* is a method of authenticating users by using a token or a unique identifier. The token is then sent with each request to the server to ensure the user can access the requested resource.
 
+*Cookie-based authentication* is a method for validating users or applications. It involves storing a unique session ID in a cookie on the user's device, which is sent with each request to the server. This allows the server to verify the session ID and determine if the user has access to the requested data or resources.
+
+To send cookies with Axios requests, we can use the withCredentials option. This tells Axios to include any cookies associated with the domain in the request. 
