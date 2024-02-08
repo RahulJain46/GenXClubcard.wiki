@@ -1,3 +1,6 @@
+
+<img width="871" alt="image" src="https://github.com/RahulJain46/GenXClubcard/assets/16988941/be159581-0742-435c-8d23-bedb6aeb68ab">
+
 **Rest VS GraphQL** 
 With the Rest end point , we will get all the data from the end point .
 Multiple round trip to get data .
