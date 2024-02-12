@@ -4,5 +4,6 @@ Public sapient interview : 9/feb
 
 Epam : 12 feb
 
-![IMG_2494 Small](https://github.com/RahulJain46/GenXClubcard/assets/16988941/e2cfe6c3-6d21-4990-9b89-a5c35649f625)
-![IMG_2495 Small](https://github.com/RahulJain46/GenXClubcard/assets/16988941/e4153428-6b0a-4770-9ba5-efa55f3de2c5)
+![IMG_2495](https://github.com/RahulJain46/GenXClubcard/assets/16988941/126f9a0f-01b9-4278-aaa9-216f3258510e)
+![IMG_2494](https://github.com/RahulJain46/GenXClubcard/assets/16988941/dcf6ce94-0abb-466a-8d3b-b0553b1333c1)
+
