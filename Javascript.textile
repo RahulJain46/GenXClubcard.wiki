@@ -328,3 +328,74 @@ To stop the bubbling and prevent handlers on the current element from running, t
 ### event.preventDefault() : stops the default action of an element from happening
 Prevent a submit button from submitting a form
 Prevent a link from following the URL
+
+
+## 
+Defining Methods in a Class#
+//creating a class named employee
+class employee{
+  //creating the constructor function
+  constructor(name,age,designation){
+    //all properties defined as they were in the constructor function
+    this.name = name
+    this.age = age
+    this.designation = designation
+  }
+  //defining methods in a class
+  //getname method returning the name of the current object
+  get getname(){
+    return this.name
+  }
+  //setname method setting the name 
+  //and displaying the name and the number of alphabets in the name
+  set setname(val){
+    this.name = val
+    console.log("New name is:", this.name)
+    console.log(`The name ${this.name} has ${val.length} alphabets`)  
+  }
+}
+//creating an object instance named "employeeObj"
+var employeeObj = new employee('Joe',22,'Developer')
+//displaying the properties of employeeObj
+console.log("Name is:",employeeObj.getname)
+console.log("Designation is:",employeeObj.designation)
+console.log("Age is:",employeeObj.age)
+employeeObj.setname = "Ted"
+
+what it is doing is getting and setting value
+
+Hiding Properties in ES6
+In order to hide the class properties, they can be declared inside the constructor using the var keyword so that they’re only accessible through getters/setters, which can also be defined inside the constructor.
+
+For the ES5 version, the convention of using _ prefix before values that need to be protected is also followed in the ES6 version.
+class Student {
+  constructor(name,age,sex,grade) {
+    //properties hidden 
+    var _name = name
+    var _age = age
+    var _sex = sex
+    var _grade = grade
+    this.getName = function() {
+      return _name
+    }
+    this.getAge = function() {
+      return _age
+    }
+    this.getSex = function() {
+      return _sex
+    }
+    this.getGrade = function() {
+      return _grade
+    }
+  }
+}
+var student1 = new Student('Kate',15,'F',8)
+console.log("Name:",student1.getName())
+console.log("Age:",student1.getAge())
+console.log("Sex:",student1.getSex())
+console.log("Grade:",student1.getGrade())
+
+What are Static Methods?
+Methods that we define inside the class get assigned to the prototype object of the class and belong to all the objects instances that get created from that class
+static methods are not defined on the prototype of class, they cannot be accessed; hence, they cannot be overridden by the child object inheriting it.
+A static method is always called from the class itself, i.e., the class name followed by the dot operator then the static method’s name
