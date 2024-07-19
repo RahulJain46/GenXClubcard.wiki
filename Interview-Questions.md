@@ -36,3 +36,18 @@
 * (35) Find All Anagrams in a String - LeetCode
 * (36) Sort Colors - LeetCode
 * (37) Range Sum of BST - LeetCode
+
+
+
+Round 1 (Problem Solving + JS based):
+-> Questions on Closures, and promises
+-> Min stack
+-> Move zeroes in matrix
+
+
+Round 2 (Problem Solving + Frontend):
+-> Create a spinner with CSS
+-> Questions on React, optimizing react apps
+-> Create a grid component with React
+-> Right view of a binary tree
+-> Remove duplicate nodes from a LinkedList
